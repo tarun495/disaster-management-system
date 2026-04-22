@@ -1,0 +1,25 @@
+.admin-dashboard {
+  padding: 2rem;
+}
+
+.stat-card {
+  transition: transform 0.2s;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+}
+
+.report-card-admin {
+  transition: all 0.3s ease;
+}
+
+.report-card-admin:hover {
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 768px) {
+  .admin-dashboard {
+    padding: 1rem;
+  }
+}
